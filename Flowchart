@@ -1,0 +1,7 @@
+
+FLOW CHART
+
+[ Camera Capture ] ──> [ Grayscale / RGB Preprocessing ] ──> [ INT8 FOMO Model ]
+                                                                   │
+                                                                   ▼
+[ GPIO Action / Alert ] <── [ Detection Output (Class + Centroid) ] ── (671 ms Latency)
